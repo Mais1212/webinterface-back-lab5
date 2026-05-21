@@ -36,9 +36,9 @@ if (!empty($errors_array)) {
         print($value . "<br>");
     }
 } else {
-    $user = 'u82468';
-    $pass = '3747530';
-    $db = new PDO('mysql:host=localhost;dbname=u82468', $user, $pass,
+    $user = 'u82466';
+    $pass = '2696372';
+    $db = new PDO('mysql:host=localhost;dbname=u82466', $user, $pass,
         [PDO::ATTR_PERSISTENT => true, PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]);
 
     try {
