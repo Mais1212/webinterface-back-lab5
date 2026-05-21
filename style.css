@@ -1,4 +1,4 @@
-
+/* Новая неузнаваемая тема - Light Airy Mint */
 * {
     margin: 0;
     padding: 0;
@@ -6,62 +6,71 @@
 }
 
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: #121212;
-    background-image: radial-gradient(circle at 15% 30%, #1e272e 0%, #0a0c10 100%);
-    color: #d4d4d4;
-    line-height: 1.5;
-    padding: 20px;
+    font-family: 'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: linear-gradient(145deg, #e8f4f8 0%, #d1e8f0 100%);
+    color: #1a3a3a;
+    line-height: 1.55;
+    padding: 2rem;
     min-height: 100vh;
 }
 
 .container {
     max-width: 1100px;
     margin: 0 auto;
-    background: #1e1e1e;
-    border-radius: 20px;
-    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.5);
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(2px);
+    border-radius: 48px;
+    box-shadow: 0 20px 50px rgba(0, 40, 30, 0.12);
     overflow: hidden;
-    border: 1px solid #2c2c2c;
+    border: 1px solid rgba(72, 187, 150, 0.3);
 }
 
 
 .header {
-    background: #252525;
-    padding: 25px 30px;
-    border-bottom: 1px solid #3a3a3a;
+    background: linear-gradient(115deg, #2c6e5c 0%, #3d8b74 100%);
+    padding: 32px 36px;
+    border-bottom: none;
 }
 .header h1 {
-    color: #d99e4c;
-    font-size: 2rem;
-    margin-bottom: 5px;
-    letter-spacing: -0.5px;
+    color: #fef9e6;
+    font-size: 2.2rem;
+    margin-bottom: 8px;
+    letter-spacing: -0.3px;
+    font-weight: 600;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.05);
 }
 .header p {
-    color: #a0a0a0;
+    color: #e6f7f0;
+    opacity: 0.9;
+    font-size: 0.95rem;
 }
 
 h1:not(.header h1) {
-    color: #d99e4c;
-    border-bottom: 2px solid #b87333;
+    color: #2c6e5c;
+    border-bottom: 3px solid #52b788;
     padding-bottom: 12px;
-    margin: 0 30px 20px 30px;
-    font-size: 1.8rem;
+    margin: 0 30px 24px 30px;
+    font-size: 1.9rem;
+    font-weight: 600;
+    letter-spacing: -0.2px;
 }
 
-/* Форма */
+/* Форма - новая стилистика */
 .form-container, .container > form {
-    padding: 30px;
+    padding: 32px 36px;
 }
 
 .form-group {
-    margin-bottom: 22px;
+    margin-bottom: 26px;
 }
 .form-group label {
     display: block;
     margin-bottom: 8px;
     font-weight: 600;
-    color: #b8b8b8;
+    color: #1e5a4a;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
 }
 .form-group input[type="text"],
 .form-group input[type="tel"],
@@ -70,194 +79,244 @@ h1:not(.header h1) {
 .form-group textarea,
 .form-group select {
     width: 100%;
-    padding: 12px 15px;
-    background: #2a2a2a;
-    border: 1px solid #444;
-    border-radius: 12px;
+    padding: 14px 18px;
+    background: #ffffff;
+    border: 2px solid #cfe3db;
+    border-radius: 24px;
     font-size: 1rem;
-    color: #eee;
-    transition: all 0.2s;
+    color: #1e3a3a;
+    transition: all 0.25s;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.02);
 }
 .form-group input:focus,
 .form-group textarea:focus,
 .form-group select:focus {
-    border-color: #b87333;
+    border-color: #52b788;
     outline: none;
-    box-shadow: 0 0 0 2px rgba(184, 115, 51, 0.3);
-    background: #2f2f2f;
+    box-shadow: 0 0 0 4px rgba(82, 183, 136, 0.2);
+    background: #fefefe;
 }
 .radio-group {
     display: flex;
-    gap: 25px;
+    gap: 32px;
     flex-wrap: wrap;
+    background: #f0f7f4;
+    padding: 14px 20px;
+    border-radius: 40px;
 }
 .radio-group label {
     display: inline-flex;
     align-items: center;
-    gap: 8px;
-    font-weight: normal;
+    gap: 10px;
+    font-weight: 500;
     cursor: pointer;
+    color: #2c6e5c;
+    text-transform: none;
+    letter-spacing: 0;
 }
 .radio-group input {
-    accent-color: #b87333;
-    width: 16px;
-    height: 16px;
+    accent-color: #52b788;
+    width: 18px;
+    height: 18px;
+    transform: scale(1.05);
+}
+.checkbox {
+    background: #f0f7f4;
+    padding: 16px 20px;
+    border-radius: 32px;
 }
 .checkbox label {
     display: inline-flex;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
     cursor: pointer;
+    font-weight: 500;
+    color: #1e5a4a;
+    text-transform: none;
 }
 .checkbox input {
-    accent-color: #b87333;
-    width: 18px;
-    height: 18px;
+    accent-color: #52b788;
+    width: 20px;
+    height: 20px;
 }
 button, input[type="submit"] {
-    background: #b87333;
+    background: linear-gradient(105deg, #2c6e5c, #409c7a);
     color: white;
     border: none;
-    padding: 12px 28px;
-    font-size: 1rem;
-    font-weight: bold;
-    border-radius: 30px;
+    padding: 14px 32px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    border-radius: 50px;
     cursor: pointer;
-    transition: all 0.2s;
+    transition: all 0.25s;
     width: 100%;
-    margin-top: 10px;
+    margin-top: 12px;
+    letter-spacing: 0.3px;
+    box-shadow: 0 6px 16px rgba(44, 110, 92, 0.3);
 }
 button:hover, input[type="submit"]:hover {
-    background: #9e5e28;
-    transform: translateY(-1px);
-    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.3);
+    background: linear-gradient(105deg, #235f4f, #328a68);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(44, 110, 92, 0.35);
 }
 
 
 .success, .success-message {
-    background: #2c5f2d;
-    color: #e6f7e6;
-    padding: 14px;
-    border-radius: 12px;
-    margin-bottom: 25px;
+    background: #d1fae5;
+    color: #115e46;
+    padding: 16px 20px;
+    border-radius: 40px;
+    margin-bottom: 28px;
     text-align: center;
-    border-left: 4px solid #97bc62;
+    border-left: 5px solid #2ecc71;
+    font-weight: 500;
 }
 .errors, .error-message, .field-error {
-    color: #e6a177;
-    font-size: 0.85rem;
-    margin-top: 5px;
+    color: #e67e22;
+    font-size: 0.8rem;
+    margin-top: 8px;
 }
 .errors {
-    background: #2a1f1a;
-    padding: 15px;
-    border-radius: 12px;
-    margin-bottom: 20px;
+    background: #fee9e0;
+    padding: 14px 20px;
+    border-radius: 28px;
+    margin-bottom: 24px;
+    border-left: 4px solid #e67e22;
 }
 .errors ul {
     margin-left: 20px;
+    color: #b85c1a;
 }
 .field-error {
     display: block;
+    font-weight: 500;
 }
 input.error, select.error, textarea.error, .radio-group input.error {
     border: 2px solid #e67e22 !important;
-    background: #2c241f;
+    background: #fff3eb !important;
 }
 
-/* Таблица для view.php */
+/* Таблица для view.php - новая эстетика */
 table {
     width: 100%;
-    border-collapse: collapse;
+    border-collapse: separate;
+    border-spacing: 0;
     margin-top: 20px;
-    background: #1e1e1e;
+    background: transparent;
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
 }
 th, td {
-    border: 1px solid #3a3a3a;
-    padding: 12px;
+    border: none;
+    padding: 15px 18px;
     text-align: left;
     vertical-align: top;
 }
 th {
-    background: #2c2c2c;
-    color: #d99e4c;
+    background: #2c6e5c;
+    color: #fef9e6;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+td {
+    background: white;
+    border-bottom: 1px solid #dcebe5;
+}
+tr:last-child td {
+    border-bottom: none;
 }
 tr:hover td {
-    background: #262626;
+    background: #f6fef9;
 }
-
 
 
 /* Ссылки внутри текста */
 a {
-    color: #d99e4c;
+    color: #409c7a;
     text-decoration: none;
+    font-weight: 500;
+    border-bottom: 1px dotted transparent;
 }
 a:hover {
-    text-decoration: underline;
+    color: #2c6e5c;
+    border-bottom-color: #52b788;
+    text-decoration: none;
 }
 
 /* Дополнительные элементы (код, подписи) */
 code {
-    background: #2a2a2a;
-    padding: 2px 6px;
-    border-radius: 6px;
-    font-family: monospace;
-    color: #e6a177;
+    background: #eef3f0;
+    padding: 3px 8px;
+    border-radius: 20px;
+    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+    color: #c9611e;
+    font-size: 0.85rem;
 }
 .screenshot {
     text-align: center;
-    margin: 15px 0;
+    margin: 20px 0;
 }
 .screenshot img {
     max-width: 100%;
-    border-radius: 12px;
-    border: 1px solid #444;
+    border-radius: 32px;
+    border: 1px solid #cfdfd7;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
 }
 .caption {
     font-style: italic;
     font-size: 0.85rem;
-    color: #aaa;
-    margin-top: 6px;
+    color: #6b9080;
+    margin-top: 10px;
 }
 
 
 
-/* Кнопки навигации и возврата */
+/* Кнопки навигации и возврата - мягкие, светлые */
 .nav-buttons, .back-link {
     margin: 30px 0 20px;
     text-align: center;
-    border-top: 1px solid #2c2c2c;
-    padding-top: 25px;
+    border-top: 2px dotted #bbdfcf;
+    padding-top: 28px;
 }
 .nav-buttons a, .back-link a {
     display: inline-block;
-    background: #b87333;        /* медный фон, как у кнопки Submit */
-    color: white;               /* белый текст */
+    background: #e0f0ea;
+    color: #2c6e5c;
     text-decoration: none;
-    padding: 10px 22px;
-    border-radius: 30px;        /* скругление как у кнопки */
+    padding: 10px 28px;
+    border-radius: 40px;
     font-weight: 600;
-    margin: 0 10px;
+    margin: 0 8px;
     transition: all 0.2s;
-    border: none;
+    border: 1px solid #c0dfd0;
     cursor: pointer;
 }
 .nav-buttons a:hover, .back-link a:hover {
-    background: #9e5e28;        /* более тёмный оттенок при наведении */
-    transform: translateY(-1px);
-    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.3);
+    background: #cde8df;
+    color: #1e5a4a;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(44, 110, 92, 0.15);
+    border-color: #8bc2a8;
 }
 
 
 
 .auth-hint {
     text-align: center;
-    margin-top: 20px;
-    color: #888;
+    margin-top: 24px;
+    color: #6b8f80;
     font-size: 0.85rem;
+    background: #eef5f1;
+    display: inline-block;
+    width: auto;
+    padding: 8px 20px;
+    border-radius: 50px;
 }
 
-.subtitle{
-     text-align: center;
+.subtitle {
+    text-align: center;
+    color: #3d8b74;
+    font-weight: 500;
+    letter-spacing: -0.2px;
 }
