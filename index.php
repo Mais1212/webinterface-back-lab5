@@ -14,9 +14,9 @@
 
     if ($_SERVER['REQUEST_METHOD'] == 'GET') {
         if (!empty($_GET['save'])) {
-            print('Спасибо, результаты сохранены.' );
-            print('Ваш логин:'. $_SESSION['uLogin'] );
-            print('Ваш пароль:'. $_SESSION['uPass'] );
+            print('!!!Спасибо, результаты сохранены.' );
+            print(' Ваш логин: '. $_SESSION['uLogin'] );
+            print(' Ваш пароль: '. $_SESSION['uPass'] );
             // Очищаем cookies с ошибками после успешного сохранения
             setcookie('errors_array', '', time() - 3600, '/');
         }
