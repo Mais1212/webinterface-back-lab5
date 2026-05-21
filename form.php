@@ -176,6 +176,14 @@
                 </button>
             </div>
         </form>
+
+
+
+        <div class="bottom-links">
+            <a href="login.php">Войти</a>           
+        </div>
+
+
         <?php if (!$is_logged_in): ?>
         <div class="auth-hint">
             <small>(Для редактирования данных нужна авторизация)</small>
