@@ -19,25 +19,25 @@ label {
     display: flex;
     flex-direction: column;
     gap: 5px;
-    color: #dddddd;
+    color: #e8e8e8;  /* Was: #dddddd - now lighter */
 }
 
 input, select, textarea {
     padding: 5px;
     background-color: #2a2a2a;
     border: 1px solid #444444;
-    color: #eeeeee;
+    color: #f0f0f0;  /* Was: #eeeeee - now lighter */
 }
 
 input:focus, select:focus, textarea:focus {
     outline: none;
-    border-color: #666666;
+    border-color: #888888;  /* Was: #666666 - more visible */
 }
 
 button {
     padding: 10px;
     background-color: #333333;
-    color: #ffffff;
+    color: #f5f5f5;  /* Was: #ffffff - slightly softer but still very light */
     border: 1px solid #555555;
     cursor: pointer;
 }
@@ -48,9 +48,9 @@ button:hover {
 
 .error-messages {
     background-color: #1a1a1a;
-    border: 1px solid #666666;
+    border: 1px solid #888888;  /* Was: #666666 - better contrast */
     padding: 10px;
     margin-bottom: 15px;
     border-radius: 5px;
-    color: #cccccc;
+    color: #f0f0f0;  /* Was: #cccccc - much lighter for errors */
 }
